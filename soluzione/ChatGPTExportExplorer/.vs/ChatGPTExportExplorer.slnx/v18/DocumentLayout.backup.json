@@ -1,0 +1,433 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\services\\exportscanner.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\services\\exportscanner.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\models\\conversation.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\models\\conversation.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7262863-F997-4EFD-BF08-CE819508C50F}|ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{F7262863-F997-4EFD-BF08-CE819508C50F}|ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj|solutionrelative:chatgptexportexplorer\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\services\\jsonimporter.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\services\\jsonimporter.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\database\\databasemanager.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\database\\databasemanager.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7262863-F997-4EFD-BF08-CE819508C50F}|ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{F7262863-F997-4EFD-BF08-CE819508C50F}|ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj|solutionrelative:chatgptexportexplorer\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7262863-F997-4EFD-BF08-CE819508C50F}|ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer\\chatgptexportexplorer.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{F7262863-F997-4EFD-BF08-CE819508C50F}|ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj|solutionrelative:chatgptexportexplorer\\chatgptexportexplorer.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7262863-F997-4EFD-BF08-CE819508C50F}|ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer\\dialog1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{F7262863-F997-4EFD-BF08-CE819508C50F}|ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj|solutionrelative:chatgptexportexplorer\\dialog1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7262863-F997-4EFD-BF08-CE819508C50F}|ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer\\my project\\application.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{F7262863-F997-4EFD-BF08-CE819508C50F}|ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj|solutionrelative:chatgptexportexplorer\\my project\\application.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7262863-F997-4EFD-BF08-CE819508C50F}|ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer\\dialog1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{F7262863-F997-4EFD-BF08-CE819508C50F}|ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj|solutionrelative:chatgptexportexplorer\\dialog1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\chatgptexportexplorer.core.vbproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\chatgptexportexplorer.core.vbproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\models\\asset.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\models\\asset.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7262863-F997-4EFD-BF08-CE819508C50F}|ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer\\applicationevents.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{F7262863-F997-4EFD-BF08-CE819508C50F}|ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj|solutionrelative:chatgptexportexplorer\\applicationevents.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\chatgptexportexplorer.core.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\chatgptexportexplorer.core.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\services\\searchengine.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\services\\searchengine.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\utils\\signaturedetector.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\utils\\signaturedetector.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\services\\searchindexer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\services\\searchindexer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\services\\iprogressreporter.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\services\\iprogressreporter.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\services\\assetrecover.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\services\\assetrecover.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\models\\assetmapentry.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\models\\assetmapentry.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\models\\operationresult.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\models\\operationresult.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\enums.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\enums.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\constants.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\constants.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\models\\searchresult.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\models\\searchresult.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|c:\\users\\rino\\source\\repos\\chatgptexportexplorer\\chatgptexportexplorer.core\\models\\message.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ED12DA41-587C-0516-F08B-B90C10C84A01}|ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj|solutionrelative:chatgptexportexplorer.core\\models\\message.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer\\MainForm.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer\\MainForm.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer\\MainForm.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer\\MainForm.vb",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAvwKcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T08:28:02.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DatabaseManager.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Database\\DatabaseManager.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\Database\\DatabaseManager.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Database\\DatabaseManager.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\Database\\DatabaseManager.vb",
+              "ViewState": "AgIAABUAAAAAAAAAAAAnwBsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T11:53:24.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JsonImporter.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Services\\JsonImporter.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\Services\\JsonImporter.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Services\\JsonImporter.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\Services\\JsonImporter.vb",
+              "ViewState": "AgIAABMAAAAAAAAAAAAawCIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T07:51:23.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExportScanner.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Services\\ExportScanner.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\Services\\ExportScanner.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Services\\ExportScanner.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\Services\\ExportScanner.vb",
+              "ViewState": "AgIAAAABAAAAAAAAAAAvwAUBAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T07:53:36.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Conversation.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Models\\Conversation.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\Models\\Conversation.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Models\\Conversation.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\Models\\Conversation.vb",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAvwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T07:41:44.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainForm.vb [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer\\MainForm.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer\\MainForm.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer\\MainForm.vb [Progettazione]",
+              "RelativeToolTip": "ChatGPTExportExplorer\\MainForm.vb [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T08:14:54.43Z",
+              "EditorCaption": " [Progettazione]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dialog1.vb [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer\\Dialog1.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer\\Dialog1.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer\\Dialog1.vb [Progettazione]",
+              "RelativeToolTip": "ChatGPTExportExplorer\\Dialog1.vb [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-07-01T09:45:16.558Z",
+              "EditorCaption": " [Progettazione]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChatGPTExportExplorer",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj",
+              "RelativeToolTip": "ChatGPTExportExplorer\\ChatGPTExportExplorer.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
+              "WhenOpened": "2026-06-30T20:18:03.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dialog1.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer\\Dialog1.Designer.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer\\Dialog1.Designer.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer\\Dialog1.Designer.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer\\Dialog1.Designer.vb",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAYwEwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-07-01T10:03:57.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Application.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer\\My Project\\Application.Designer.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer\\My Project\\Application.Designer.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer\\My Project\\Application.Designer.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer\\My Project\\Application.Designer.vb",
+              "ViewState": "AgIAABsAAAAAAAAAAAAQwCUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-07-01T09:38:42.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Asset.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Models\\Asset.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\Models\\Asset.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Models\\Asset.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\Models\\Asset.vb",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvxgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T07:38:55.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChatGPTExportExplorer.Core.vbproj",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
+              "WhenOpened": "2026-06-30T07:50:05.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApplicationEvents.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer\\ApplicationEvents.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer\\ApplicationEvents.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer\\ApplicationEvents.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer\\ApplicationEvents.vb",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T20:23:40.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ChatGPTExportExplorer.Core",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\ChatGPTExportExplorer.Core.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
+              "WhenOpened": "2026-06-30T20:20:38.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SearchEngine.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Services\\SearchEngine.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\Services\\SearchEngine.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Services\\SearchEngine.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\Services\\SearchEngine.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T11:56:41.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SignatureDetector.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Utils\\SignatureDetector.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\Utils\\SignatureDetector.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Utils\\SignatureDetector.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\Utils\\SignatureDetector.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T07:47:53.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SearchIndexer.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Services\\SearchIndexer.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\Services\\SearchIndexer.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Services\\SearchIndexer.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\Services\\SearchIndexer.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T11:55:41.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IProgressReporter.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Services\\IProgressReporter.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\Services\\IProgressReporter.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Services\\IProgressReporter.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\Services\\IProgressReporter.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T08:46:31.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AssetRecover.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Services\\AssetRecover.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\Services\\AssetRecover.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Services\\AssetRecover.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\Services\\AssetRecover.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T08:18:25.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AssetMapEntry.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Models\\AssetMapEntry.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\Models\\AssetMapEntry.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Models\\AssetMapEntry.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\Models\\AssetMapEntry.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T08:35:48.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OperationResult.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Models\\OperationResult.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\Models\\OperationResult.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Models\\OperationResult.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\Models\\OperationResult.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T07:44:19.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Enums.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Enums.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\Enums.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Enums.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\Enums.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T07:34:43.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Constants.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Constants.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\Constants.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Constants.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\Constants.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T07:43:17.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SearchResult.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Models\\SearchResult.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\Models\\SearchResult.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Models\\SearchResult.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\Models\\SearchResult.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T07:42:31.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Message.vb",
+              "DocumentMoniker": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Models\\Message.vb",
+              "RelativeDocumentMoniker": "ChatGPTExportExplorer.Core\\Models\\Message.vb",
+              "ToolTip": "C:\\Users\\Rino\\source\\repos\\ChatGPTExportExplorer\\ChatGPTExportExplorer.Core\\Models\\Message.vb",
+              "RelativeToolTip": "ChatGPTExportExplorer.Core\\Models\\Message.vb",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAcwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-30T07:40:28.884Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

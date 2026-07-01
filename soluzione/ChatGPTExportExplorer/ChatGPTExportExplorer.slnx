@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ChatGPTExportExplorer.Core/ChatGPTExportExplorer.Core.vbproj" />
+  <Project Path="ChatGPTExportExplorer/ChatGPTExportExplorer.vbproj" />
+</Solution>
